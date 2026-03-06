@@ -1,0 +1,60 @@
+NASA RAG - Evaluation Dataset
+Sample Questions and Expected Responses
+
+
+QUESTION 1 [Category: Crew | Mission: Apollo 11]
+
+Question: Who was the first person to walk on the Moon during Apollo 11?
+
+Expected Response:
+Neil Armstrong was the first person to walk on the Moon during the Apollo 11
+mission on July 20, 1969.
+
+Expected Keywords: Neil Armstrong, first person, moon
+
+
+QUESTION 2 [Category: Overview | Mission: Apollo 11]
+
+Question: What were the main objectives of Apollo 11 according to the mission documents?
+
+Expected Response:
+The main objective of Apollo 11 was to perform the first successful human
+landing on the Moon and return the crew safely to Earth while collecting
+scientific data and lunar samples.
+
+Expected Keywords: moon landing, objectives, lunar samples
+
+
+QUESTION 3 [Category: Emergency | Mission: Apollo 13]
+
+Question: What problems did Apollo 13 encounter?
+
+Expected Response:
+Apollo 13 experienced a major failure when an oxygen tank exploded in the
+service module, which caused loss of power and oxygen and forced the crew
+to abort the lunar landing mission.
+
+Expected Keywords: oxygen tank, explosion, service module
+
+
+QUESTION 4 [Category: Timeline | Mission: Apollo 13]
+
+Question: What did Mission Control say after the Apollo 13 oxygen tank incident?
+
+Expected Response:
+After the oxygen tank explosion, the crew reported the famous message
+"Houston, we've had a problem," alerting Mission Control to the emergency.
+
+Expected Keywords: Houston, problem, Mission Control
+
+
+QUESTION 5 [Category: Disaster Analysis | Mission: Challenger]
+
+Question: What was the key cause discussed related to the Challenger disaster?
+
+Expected Response:
+The Challenger disaster was primarily caused by the failure of the O-ring
+seals in the solid rocket booster joints, which allowed hot gases to escape
+and led to the destruction of the shuttle.
+
+Expected Keywords: O-ring, booster, failure
